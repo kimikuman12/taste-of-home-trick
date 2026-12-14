@@ -28,7 +28,9 @@ node main.ts
 No dependencies (Node 22+ stdlib only). The program writes the line to
 `/output/entry.txt` (with a copy in `out/entry.txt`) and re-renders the
 three screenshots in `screenshots/` with a small built-in PNG rasterizer —
-deterministic, same bytes every run.
+deterministic, same bytes every run. The trick was never the whisper: it
+was a grandmother's way of keeping everyone in the kitchen, talking, until
+the rendang — and the family — were done.
 
 ---
 
