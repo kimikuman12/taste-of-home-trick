@@ -7,6 +7,8 @@
 // the card's real instruction, and the kitchen table it kept full.
 //
 // No dependencies. Deterministic: same bytes on every run.
+// Revision: the whisper was never an ingredient — it was the excuse that
+// kept three generations in the kitchen until they talked.
 
 const fs = require("node:fs");
 const path = require("node:path");
